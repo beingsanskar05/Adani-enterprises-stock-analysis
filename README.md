@@ -38,7 +38,8 @@ The dashboard provides **daily, monthly, quarterly, and yearly analysis** with d
 
 ## Dashboard Preview
 
-(Add Screenshot Here)
+<img width="1267" height="668" alt="image" src="https://github.com/user-attachments/assets/600b743d-9182-48e1-a05d-7c9b3e752450" />
+
 
 ---
 
